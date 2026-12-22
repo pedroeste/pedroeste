@@ -10,7 +10,7 @@
 -  B.Sc. in Computer Science.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,angular,ts,git,nodejs,python,mysql,aws&perline=12" height="36" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,angular,ts,git,nodejs,python,mysql,aws,azure&perline=12" height="36" />
 </p>
 
 ----
