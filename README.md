@@ -12,5 +12,5 @@
 </p>
 
 <a href="https://www.linkedin.com/in/pedro-efernandez">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="28" />
+  <img src="https://skillicons.dev/icons?i=linkedin" height="36" />
 </a>
